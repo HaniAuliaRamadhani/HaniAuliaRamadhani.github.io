@@ -199,6 +199,16 @@ body {
     margin-bottom: 20px;
 }
 
+a {
+  text-decoration: none;   
+  color: inherit;          
+}
+
+.link-custom {
+  text-decoration: none;
+  color: inherit;
+}
+
 /* Skill */
 .skill-container {
     display: grid;
@@ -225,6 +235,45 @@ body {
     width: 200px;
     height: 160px;
     object-fit: cover;
+}
+
+
+.pengalaman-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.pengalaman-card {
+    display: flex;
+    align-items: center;
+    width: 80%; /* bisa diganti 100% jika ingin full */
+    max-width: 1100px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.pengalaman-card img {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.pengalaman-info {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+}
+
+.pengalaman-info h3 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.pengalaman-info p {
+    font-size: 20px;
 }
 
 /* Contact */
